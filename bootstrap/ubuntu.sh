@@ -34,6 +34,9 @@ packages=(
     brightnessctl
     playerctl
     libnotify-bin
+    tlp
+    tlp-pd
+    tlp-rdw
     # WM Hyprland (ppa:cppiber/hyprland, resolute's is too old)
     uwsm
     hyprland
@@ -99,6 +102,10 @@ fi
 
 if ! grep -rqs "jdxcode/mise" /etc/apt/sources.list.d/; then
     sudo add-apt-repository -y --no-update ppa:jdxcode/mise
+fi
+
+if ! grep -rqs "linrunner/tlp" /etc/apt/sources.list.d/; then
+    sudo add-apt-repository ppa:linrunner/tlp
 fi
 
 if [[ ! -f /etc/apt/sources.list.d/noctalia-resolute.sources ]]; then
