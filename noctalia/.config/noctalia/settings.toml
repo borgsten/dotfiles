@@ -1,10 +1,10 @@
 [bar.default]
-end = [ "cpu", "ram", "notifications", "network", "bluetooth", "volume", "brightness", "battery", "session", "tray" ]
 margin_edge = 0
 margin_ends = 0
 radius = 0
-center = [ "privacy", "clock", "widget" ]
-start = [ "wallpaper", "workspaces" ]
+center = [ "privacy", "clock", "hypr-mirror" ]
+start = [ "workspaces" ]
+end = [ "cpu", "ram", "notifications", "network", "bluetooth", "volume", "brightness", "battery", "session", "tray" ]
 
 [lockscreen]
 transition = [ "crt" ]
@@ -45,7 +45,7 @@ data_path = "~/.config/noctalia/bookmarks.json"
 [plugins]
 enabled = [ "dunarand/bookmarks", "profidev/hypr-screen-mirror" ]
 
-[widget.widget]
+[widget.hypr-mirror]
 type = "profidev/hypr-screen-mirror:widget"
 
 [wallpaper]
