@@ -13,7 +13,6 @@ local ALIASES = {
     sys = 'sys',
     cmd = 'cmd',
     tbl = 'tbl',
-    scratchpad = 'scratchpad',
     watch = 'watch',
     theme = 'theme',
 }
@@ -30,7 +29,6 @@ local ALIASES = {
 ---@field sys Util.Sys
 ---@field cmd Util.Cmd
 ---@field tbl Util.Tbl
----@field scratchpad Util.Scratchpad
 ---@field watch Util.Watch
 ---@field theme Util.Theme
 local M = setmetatable({}, {
